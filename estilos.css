@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding 0;
+}
+
+h1 {
+    font-size: 35px;
+    font-weight: bold;
+}
+
+h2 {
+    font: bold 15px Microsoft JhengHei UI Light
+}
+
+h5 {
+    font: bold 17px Microsoft JhengHei UI
+}
+
+header, section, footer, aside, nav, article, hgroup {
+    display: block;
+}
+
+body {
+    text-align: left;
+    background: white;
+}
+
+.agrupar {
+    width: 872px;
+    border: 3px solid black;
+    margin: 15px auto;
+    background: rgba(255, 180, 180, 0.985);
+}
+
+.cabecera {
+    background: #9b0322;
+    padding: 10px;
+}
+
+.cabecera h1 {
+    text-align: left;
+}
+
+.cabecera h5 {
+    text-align: right;
+}
+
+.intro {
+    background: rgba(255, 180, 180, 0.985);
+    padding: 12px 17px;
+    text-align: left;
+}
+
+.seccion {
+    background: rgba(255, 180, 180, 0.985);
+    margin: 15px;
+    font: bold 14px Microsoft JhengHei UI Light;
+}
+
+.a .cont {
+    background: #d2042d;
+    border: 3px solid black;
+    padding: 10px;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font: bold 17px Microsoft JhengHei UI Light;
+}
+.a img {
+    margin-right: 17px;
+    width: 120px;
+}
+
+.a1 .cont1 {
+    background: #9b0322;
+    border: 3px solid black;
+    padding: 10px;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font: bold 17px Microsoft JhengHei UI Light;
+}
+.a1 img {
+    margin-right: 17px;
+    width: 120px;
+}
+
+.atentamente {
+    padding: 10px 20px;
+    text-align: left;
+}
+
+.link {
+    font: bold 14px Microsoft JhengHei UI Light;
+    color: #9b0322;
+}
